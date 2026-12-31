@@ -1724,4 +1724,87 @@ if(articleId){
  else{document.title=a.title+' | YOUR ARCLE';articleView.innerHTML=`<a class="back-link" href="./">← Back to all articles</a><div class="article-heading"><span class="category-label">${escapeHTML(a.category)}</span><p class="article-date">${escapeHTML(a.date)} · ${escapeHTML(a.author)} · Article ${a.number}</p><h1>${escapeHTML(a.title)}</h1><p class="article-deck">${escapeHTML(a.excerpt)}</p></div><div class="article-body">${a.content.map(p=>`<p>${escapeHTML(p)}</p>`).join('')}<div class="editor-note"><b>Editorial note</b><p>This is a general informational article, not a breaking-news report. Verify time-sensitive claims with reliable primary sources.</p></div><a class="button" href="./">Explore more articles ↗</a></div>`}
 }else{render()}
 
-</script></body></html>
+</script>
+<style>
+.policy-section {
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 25px;
+  background: #111827;
+  color: #f9fafb;
+  border-radius: 14px;
+  line-height: 1.8;
+}
+.policy-section h2 {
+  color: #60a5fa;
+}
+.policy-links {
+  text-align: center;
+  padding: 20px;
+}
+.policy-links a {
+  color: #60a5fa;
+  margin: 8px;
+  text-decoration: none;
+}
+</style>
+
+<div class="policy-links">
+  <a href="#about">About Us</a>
+  <a href="#privacy">Privacy Policy</a>
+  <a href="#terms">Terms</a>
+  <a href="#contact">Contact Us</a>
+</div>
+
+<section id="about" class="policy-section">
+  <h2>About YOUR ARCLE</h2>
+  <p>YOUR ARCLE is an independent digital news platform
+  providing information across multiple categories.</p>
+  <p>Our categories include World News, Technology,
+  Business, Science, Sports, Entertainment, Education
+  and Health.</p>
+  <p>Our goal is to make news and information accessible
+  to readers around the world.</p>
+</section>
+
+<section id="privacy" class="policy-section">
+  <h2>Privacy Policy</h2>
+  <p>YOUR ARCLE respects the privacy of its visitors.</p>
+  <h3>Information Collection</h3>
+  <p>We may collect basic technical information such as
+  browser type, device information and website usage
+  through analytics or advertising services.</p>
+  <h3>Cookies and Advertising</h3>
+  <p>Third-party advertising providers, including Google
+  when enabled, may use cookies to serve advertisements
+  based on visits to this and other websites.</p>
+  <h3>Third-Party Services</h3>
+  <p>Third-party services have their own privacy policies.
+  Please review those policies before using their services.</p>
+  <h3>Contact</h3>
+  <p>For privacy questions, contact us using the email
+  listed on our Contact Us section.</p>
+</section>
+
+<section id="terms" class="policy-section">
+  <h2>Terms and Conditions</h2>
+  <p>By accessing YOUR ARCLE, you agree to these terms.</p>
+  <h3>Content</h3>
+  <p>Website content is provided for general informational
+  purposes. Readers should independently verify important
+  information.</p>
+  <h3>Copyright</h3>
+  <p>Do not copy or republish our original content without
+  permission from the relevant rights holder.</p>
+  <h3>External Links</h3>
+  <p>We are not responsible for the content or policies
+  of external websites.</p>
+</section>
+
+<section id="contact" class="policy-section">
+  <h2>Contact YOUR ARCLE</h2>
+  <p>For questions, corrections or feedback, contact us:</p>
+  <p>Email: <a href="mailto:YOUR-EMAIL@example.com">
+  YOUR-EMAIL@example.com</a></p>
+</section>
+</body></html>
